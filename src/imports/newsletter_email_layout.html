@@ -1,0 +1,351 @@
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--font-sans); background: transparent; }
+
+.switcher {
+  display: flex; gap: 6px; margin-bottom: 1.5rem; flex-wrap: wrap;
+}
+.sw-btn {
+  font-size: 12px; padding: 5px 14px; border-radius: 999px;
+  border: 0.5px solid var(--color-border-secondary);
+  background: transparent; color: var(--color-text-secondary); cursor: pointer;
+  transition: all .15s;
+}
+.sw-btn.active {
+  background: var(--color-text-primary); color: var(--color-background-primary);
+  border-color: var(--color-text-primary);
+}
+
+.panels {}
+.panel { display: none; }
+.panel.active { display: block; }
+
+.email-frame {
+  background: #f4f2ed;
+  border-radius: 12px;
+  padding: 28px 20px;
+  border: 0.5px solid var(--color-border-tertiary);
+}
+
+.email-body {
+  max-width: 480px;
+  margin: 0 auto;
+  background: #FFFDF8;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 0.5px solid #E0DDD6;
+}
+
+.em-header {
+  padding: 18px 28px 16px;
+  border-bottom: 0.5px solid #E8E4DC;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.em-wordmark { font-size: 13px; font-weight: 500; color: #1a1a1a; letter-spacing: -0.01em; }
+.em-issue { font-size: 11px; color: #888780; }
+
+.em-hero {
+  background: #0F2027;
+  padding: 28px 28px 24px;
+  position: relative;
+}
+.em-kicker {
+  font-size: 9px; letter-spacing: 0.09em; color: rgba(255,255,255,0.45);
+  text-transform: uppercase; margin-bottom: 18px;
+}
+.em-hero-inner { display: flex; align-items: flex-start; gap: 18px; }
+.em-avatar-lg {
+  width: 72px; height: 72px; border-radius: 50%; flex-shrink: 0;
+  background: #E1F5EE; display: flex; align-items: center; justify-content: center;
+  font-size: 22px; font-weight: 500; color: #085041;
+  border: 2px solid rgba(255,255,255,0.15);
+}
+.em-hero-text {}
+.em-hero-name { font-size: 17px; font-weight: 500; color: #fff; line-height: 1.2; margin-bottom: 3px; }
+.em-hero-role { font-size: 11px; color: rgba(255,255,255,0.5); margin-bottom: 14px; }
+.em-hero-quote {
+  font-size: 12px; color: rgba(255,255,255,0.75); font-style: italic;
+  line-height: 1.65; border-left: 2px solid rgba(255,255,255,0.2); padding-left: 12px;
+}
+
+.em-book-band {
+  display: flex; align-items: center; gap: 14px;
+  padding: 16px 28px; background: #F5F0E8; border-bottom: 0.5px solid #E8E4DC;
+}
+.em-book-spine {
+  width: 40px; height: 58px; background: #185FA5; border-radius: 3px; flex-shrink: 0;
+  display: flex; align-items: center; justify-content: center; padding: 5px;
+}
+.em-book-spine span { font-size: 7px; color: rgba(255,255,255,0.85); text-align: center; line-height: 1.3; }
+.em-book-meta {}
+.em-book-title { font-size: 13px; font-weight: 500; color: #1a1a1a; margin-bottom: 2px; }
+.em-book-author { font-size: 11px; color: #888780; margin-bottom: 8px; }
+.em-cta-btn {
+  display: inline-block; font-size: 11px; font-weight: 500;
+  padding: 6px 14px; border-radius: 6px;
+  background: #1a1a1a; color: #FFFDF8; cursor: pointer;
+}
+
+.em-body { padding: 22px 28px; }
+
+.em-intro { font-size: 13px; color: #333; line-height: 1.75; margin-bottom: 20px; }
+
+.em-why-label {
+  font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase;
+  color: #888780; margin-bottom: 10px; font-weight: 500;
+}
+.em-why-block {
+  background: #F5F0E8; border-radius: 8px; padding: 14px 16px;
+  font-size: 12px; color: #333; line-height: 1.7; margin-bottom: 20px;
+  font-style: italic;
+}
+
+.em-divider { border: none; border-top: 0.5px solid #E8E4DC; margin: 18px 0; }
+
+.em-about-label {
+  font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase;
+  color: #888780; margin-bottom: 8px; font-weight: 500;
+}
+.em-about { font-size: 12px; color: #555; line-height: 1.75; margin-bottom: 20px; }
+
+.em-secondary-label {
+  font-size: 9px; letter-spacing: 0.08em; text-transform: uppercase;
+  color: #888780; margin-bottom: 10px; font-weight: 500;
+}
+.em-secondary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 20px; }
+.em-sec-card {
+  background: #F5F0E8; border-radius: 6px; padding: 10px 12px;
+  border: 0.5px solid #E0DDD6;
+}
+.em-sec-name { font-size: 11px; font-weight: 500; color: #1a1a1a; margin-bottom: 1px; }
+.em-sec-book { font-size: 10px; color: #888780; margin-bottom: 6px; }
+.em-sec-link { font-size: 10px; color: #0F6E56; }
+
+.em-affiliate {
+  font-size: 10px; color: #aaa; line-height: 1.6;
+  border-top: 0.5px solid #E8E4DC; padding-top: 14px; margin-bottom: 14px;
+}
+
+.em-footer {
+  padding: 14px 28px 18px; border-top: 0.5px solid #E8E4DC;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.em-footer-brand { font-size: 11px; color: #888780; }
+.em-footer-links { display: flex; gap: 12px; }
+.em-footer-links span { font-size: 10px; color: #aaa; cursor: pointer; }
+
+.annotation {
+  display: flex; align-items: flex-start; gap: 10px;
+  margin: 8px 0 4px; padding: 8px 12px;
+  background: var(--color-background-secondary);
+  border-radius: var(--border-radius-md);
+  border: 0.5px solid var(--color-border-tertiary);
+}
+.ann-num {
+  width: 18px; height: 18px; border-radius: 50%; flex-shrink: 0;
+  background: var(--color-text-primary); color: var(--color-background-primary);
+  font-size: 10px; font-weight: 500; display: flex; align-items: center; justify-content: center;
+}
+.ann-text { font-size: 12px; color: var(--color-text-secondary); line-height: 1.5; }
+.ann-text strong { color: var(--color-text-primary); font-weight: 500; }
+
+.plain-email {
+  max-width: 480px; margin: 0 auto;
+  background: #FFFDF8; border-radius: 8px;
+  border: 0.5px solid #E0DDD6; overflow: hidden;
+}
+.pe-header {
+  padding: 16px 28px; border-bottom: 0.5px solid #E8E4DC;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.pe-body { padding: 24px 28px; }
+.pe-greeting { font-size: 13px; color: #333; line-height: 1.75; margin-bottom: 16px; }
+.pe-rule { border: none; border-top: 0.5px solid #E8E4DC; margin: 16px 0; }
+.pe-pick-header { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.pe-pick-avatar {
+  width: 44px; height: 44px; border-radius: 50%; flex-shrink: 0;
+  background: #E1F5EE; display: flex; align-items: center; justify-content: center;
+  font-size: 14px; font-weight: 500; color: #085041;
+}
+.pe-pick-name { font-size: 13px; font-weight: 500; color: #1a1a1a; }
+.pe-pick-role { font-size: 11px; color: #888780; }
+.pe-quote {
+  font-size: 13px; font-style: italic; color: #333; line-height: 1.75;
+  border-left: 2px solid #E8E4DC; padding-left: 14px; margin-bottom: 14px;
+}
+.pe-book { font-size: 12px; color: #555; margin-bottom: 16px; line-height: 1.6; }
+.pe-link { font-size: 12px; color: #0F6E56; text-decoration: underline; cursor: pointer; }
+.pe-sign { font-size: 13px; color: #333; line-height: 1.75; margin-top: 20px; }
+.pe-footer { padding: 12px 28px 14px; border-top: 0.5px solid #E8E4DC; }
+.pe-footer span { font-size: 10px; color: #aaa; margin-right: 12px; cursor: pointer; }
+</style>
+
+<div style="padding: 1.5rem 0 2rem;">
+
+<div class="switcher">
+  <button class="sw-btn active" onclick="sw('designed')">
+    <i class="ti ti-layout" style="font-size:12px;margin-right:4px" aria-hidden="true"></i>Designed
+  </button>
+  <button class="sw-btn" onclick="sw('plain')">
+    <i class="ti ti-align-left" style="font-size:12px;margin-right:4px" aria-hidden="true"></i>Plain text style
+  </button>
+</div>
+
+<div class="panels">
+
+<div class="panel active" id="panel-designed">
+<div class="email-frame">
+  <div class="email-body">
+
+    <div class="em-header">
+      <span class="em-wordmark">Your Publication</span>
+      <span class="em-issue">Summer reads · Issue 4 of 60</span>
+    </div>
+
+    <div class="em-hero">
+      <div class="em-kicker">Summer reads 2025 · New drop</div>
+      <div class="em-hero-inner">
+        <div class="em-avatar-lg">SC</div>
+        <div class="em-hero-text">
+          <div class="em-hero-name">Sarah Chen</div>
+          <div class="em-hero-role">Co-founder & CEO, Lumio · ex-Stripe</div>
+          <div class="em-hero-quote">"A multigenerational epic that destroyed me in the best possible way. Give it a long weekend and disappear into it."</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="em-book-band">
+      <div class="em-book-spine"><span>The Covenant of Water</span></div>
+      <div class="em-book-meta">
+        <div class="em-book-title">The Covenant of Water</div>
+        <div class="em-book-author">Abraham Verghese · Fiction · 736pp</div>
+        <div class="em-cta-btn">Buy this book →</div>
+      </div>
+    </div>
+
+    <div class="em-body">
+
+      <p class="em-intro">Sarah reads roughly 60 books a year, but when we asked her for a single summer pick, she didn't hesitate. Here's why this one stuck.</p>
+
+      <div class="em-why-label">Why she picked it</div>
+      <div class="em-why-block">"Verghese writes with such patience. In an era of hot takes and 280 characters, the novel's unhurried pace felt like a gift. It reminded me what it feels like to be absorbed in something completely."</div>
+
+      <div class="em-about-label">About the book</div>
+      <div class="em-about">Spanning three generations of a South Indian family, <em>The Covenant of Water</em> follows a mysterious affliction that touches one member of each generation. Verghese spent over a decade writing it. It won the 2023 Wellcome Book Prize.</div>
+
+      <hr class="em-divider">
+
+      <div class="em-secondary-label">Also live this week</div>
+      <div class="em-secondary-grid">
+        <div class="em-sec-card">
+          <div class="em-sec-name">Raj Patel</div>
+          <div class="em-sec-book">Same as Ever — Housel</div>
+          <div class="em-sec-link">Read pick →</div>
+        </div>
+        <div class="em-sec-card">
+          <div class="em-sec-name">Tom Wills</div>
+          <div class="em-sec-book">Orbital — Harvey</div>
+          <div class="em-sec-link">Read pick →</div>
+        </div>
+      </div>
+
+      <div class="em-affiliate">Affiliate disclosure: links in this email earn us a small commission at no cost to you. We only feature books people genuinely recommended — no paid placements, ever.</div>
+
+    </div>
+
+    <div class="em-footer">
+      <span class="em-footer-brand">Your Publication · yoursite.com</span>
+      <div class="em-footer-links">
+        <span>Unsubscribe</span>
+        <span>View in browser</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div style="margin-top: 1.25rem; display: flex; flex-direction: column; gap: 6px;">
+  <div class="annotation">
+    <div class="ann-num">1</div>
+    <div class="ann-text"><strong>Dark hero block</strong> — face photo + quote is the very first thing readers see. Opens like a magazine profile, not a product email.</div>
+  </div>
+  <div class="annotation">
+    <div class="ann-num">2</div>
+    <div class="ann-text"><strong>Book band</strong> — spine visual + buy CTA sits immediately below the quote while the emotional pull is still fresh.</div>
+  </div>
+  <div class="annotation">
+    <div class="ann-num">3</div>
+    <div class="ann-text"><strong>Second quote block</strong> — a longer pull quote in their own words, separate from the hero tagline. This is the shareable excerpt.</div>
+  </div>
+  <div class="annotation">
+    <div class="ann-num">4</div>
+    <div class="ann-text"><strong>"Also live this week" strip</strong> — nudges to the hub without overwhelming the main pick. Two cards max.</div>
+  </div>
+  <div class="annotation">
+    <div class="ann-num">5</div>
+    <div class="ann-text"><strong>Affiliate disclosure</strong> — plain text, not a badge. Transparent and trust-building rather than legalistic.</div>
+  </div>
+</div>
+</div>
+
+<div class="panel" id="panel-plain">
+<div class="email-frame">
+  <div class="plain-email">
+    <div class="pe-header">
+      <span style="font-size:13px;font-weight:500;color:#1a1a1a;">Your Publication</span>
+      <span style="font-size:11px;color:#888780;">Issue 4 of 60</span>
+    </div>
+    <div class="pe-body">
+      <p class="pe-greeting">Hi there,</p>
+      <p class="pe-greeting">Two drops this week. Today's is from Sarah Chen — co-founder of Lumio, former Stripe. She reads about 60 books a year and, when pressed, gave us exactly one.</p>
+      <hr class="pe-rule">
+      <div class="pe-pick-header">
+        <div class="pe-pick-avatar">SC</div>
+        <div>
+          <div class="pe-pick-name">Sarah Chen · Pick #04</div>
+          <div class="pe-pick-role">Co-founder & CEO, Lumio</div>
+        </div>
+      </div>
+      <div class="pe-quote">"A multigenerational epic that destroyed me in the best possible way. Give it a long weekend and disappear into it."</div>
+      <p class="pe-book"><strong style="color:#1a1a1a;">The Covenant of Water</strong> by Abraham Verghese. 736 pages. Spans three generations of a Kerala family. A decade in the writing. Won the 2023 Wellcome Book Prize. Slow, gorgeous, and completely absorbing.</p>
+      <a class="pe-link">Read the full pick + buy the book →</a>
+      <hr class="pe-rule">
+      <p class="pe-greeting" style="font-size:12px;color:#555;">Also live: Raj Patel on <em>Same as Ever</em> and Tom Wills on <em>Orbital</em>. Both at yoursite.com/reads.</p>
+      <p class="pe-sign">Until Friday,<br><span style="color:#888780;">The [Name] team</span></p>
+    </div>
+    <div class="pe-footer">
+      <span>Unsubscribe</span>
+      <span>View in browser</span>
+      <span>Affiliate disclosure</span>
+    </div>
+  </div>
+</div>
+
+<div style="margin-top: 1.25rem; display: flex; flex-direction: column; gap: 6px;">
+  <div class="annotation">
+    <div class="ann-num">1</div>
+    <div class="ann-text"><strong>Conversational opener</strong> — reads like a note from an editor, not a marketing blast. Works especially well for newsletter audiences who signed up for editorial voice.</div>
+  </div>
+  <div class="annotation">
+    <div class="ann-num">2</div>
+    <div class="ann-text"><strong>One link</strong> — everything routes to the recommender page. Fewer choices, higher click-through. Affiliate conversion happens on the site, not in the email.</div>
+  </div>
+  <div class="annotation">
+    <div class="ann-num">3</div>
+    <div class="ann-text"><strong>Plain text style renders perfectly</strong> in every email client, including Gmail clipping, dark mode, and mobile. Zero design risk.</div>
+  </div>
+</div>
+</div>
+
+</div>
+</div>
+
+<script>
+function sw(id) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.sw-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('panel-' + id).classList.add('active');
+  event.currentTarget.classList.add('active');
+}
+</script>
