@@ -1,3 +1,5 @@
+import billHolstonPhoto from '../../imports/Bill_Holston.jpg';
+
 export type Genre =
   | 'Historical Fiction & Classics'
   | 'Literary Fiction'
@@ -13,7 +15,7 @@ export type Genre =
   | "Children's Book";
 
 export const GENRE_SHORT_LABELS: Record<Genre, string> = {
-  'Historical Fiction & Classics':        'Historical',
+  'Historical Fiction & Classics':        'Historical Fiction',
   'Literary Fiction':                     'Literary',
   'Thrillers & Mysteries':                'Thrillers',
   'History & Biography':                  'History',
@@ -68,7 +70,7 @@ type Raw = Omit<Recommender, 'id' | 'pickNumber'>;
 
 const RAW: Raw[] = [
   {
-    name: 'Bill Holston', role: 'Attorney, ED Human Rights Initiative', headshotUrl: '',
+    name: 'Bill Holston', role: 'Attorney, ED Human Rights Initiative', headshotUrl: billHolstonPhoto,
     book: { title: 'James', author: 'Percival Everett', genre: 'Historical Fiction & Classics', year: 2024, summary: 'A gripping reimagining of Huckleberry Finn told from Jim\'s perspective. It reveals James as a brilliant, literate man who feigns ignorance to survive, detailing his harrowing journey to protect his family and claim his freedom.', coverImageUrl: 'https://assets.dmagstatic.com/wp-content/uploads/2026/06/James-By-Percival-Everett-.webp', bookshopUrl: 'https://go.skimresources.com?id=254083X1738117&xs=1&url=https%3A%2F%2Fbookshop.org%2Fp%2Fbooks%2Fjames-a-novel-percival-everett%2Fb56d9fd60338aeee%3Fean%3D9780593862735%26next%3Dt&sref=summer-reading-guide', bnUrl: 'https://on.ltk.com/+pxNKuelAz1u9SXBwEHG6fw', amazonUrl: 'https://on.ltk.com/+UbWmhhL3TeJ-tZKjph0uow', interabangUrl: 'https://interabangbooks.com/book/9780593862735' },
     shortQuote: 'A powerful and redemptive retelling of Huckleberry Finn. It elevates the character Jim\'s voice and is a great illustration of how a person\'s standing in community can render people either unseen or regarded as lesser. Important, but a humorous take and a wonderful read.',
     fullQuote: 'A powerful and redemptive retelling of Huckleberry Finn. It elevates the character Jim\'s voice and is a great illustration of how a person\'s standing in community can render people either unseen or regarded as lesser. Important, but a humorous take and a wonderful read.',
@@ -122,14 +124,14 @@ const RAW: Raw[] = [
     fullQuote: 'The terrifyingly timely and poignantly perfect book for the political hell-summer we\'re all about to endure.',
   },
   {
-    name: 'Bill Holston', role: 'Attorney, ED Human Rights Initiative', headshotUrl: '',
+    name: 'Bill Holston', role: 'Attorney, ED Human Rights Initiative', headshotUrl: billHolstonPhoto,
     book: { title: 'Someone Like Us', author: 'Dinaw Mengestu', genre: 'Literary Fiction', year: 2024, summary: 'Follows Mamush, a journalist of Ethiopian descent, investigating his late father figure\'s hidden past across America, confronting family secrets and his own unresolved trauma.', coverImageUrl: 'https://assets.dmagstatic.com/wp-content/uploads/2026/06/Someone-Like-Us-by-Dinaw-Mengestu-.webp', bookshopUrl: 'https://go.skimresources.com?id=254083X1738117&xs=1&url=https%3A%2F%2Fbookshop.org%2Fp%2Fbooks%2Fsomeone-like-us-a-novel-dinaw-mengestu%2F35526750b2ab6c64%3Fean%3D9780345805676%26next%3Dt&sref=summer-reading-guide', bnUrl: 'https://on.ltk.com/+SnFRf9bTGoci2LGqPczPtw', amazonUrl: 'https://on.ltk.com/+XWJvl0odseDYx5sanGA1yg', interabangUrl: 'https://interabangbooks.com/book/9780385350006' },
     shortQuote: 'A different take on the immigration story, told by a first-generation Ethiopian. Fresh, funny, and cuts through the stereotypes. Moving and innovative.',
     fullQuote: 'A different take on the immigration story, told by a first-generation Ethiopian. Fresh, funny, and cuts through the stereotypes. Moving and innovative.',
   },
   {
     name: 'Drew Dawson', role: 'Co-owner, Bird\'s Bookstore', headshotUrl: '',
-    book: { title: 'Cosmicomics', author: 'Italo Calvino', genre: 'Literary Fiction', year: 1965, summary: 'A collection of 12 surreal, playful stories that weave astrophysics and evolutionary biology into everyday human drama, narrated by an ageless being who witnessed the entire history of the universe.', coverImageUrl: 'https://assets.dmagstatic.com/wp-content/uploads/2026/06/Cosmicomics-.webp', bookshopUrl: 'https://go.skimresources.com?id=254083X1738117&xs=1&url=https%3A%2F%2Fbookshop.org%2Fp%2Fbooks%2Fthe-complete-cosmicomics-italo-calvino%2F104c45fea82bb150%3Fean%3D9780544577879%26next%3Dt&sref=summer-reading-guide', bnUrl: 'https://on.ltk.com/+eVgw-ugAfWjcAUTVkI0dQw', amazonUrl: 'https://on.ltk.com/+2Fli8zjvGEAIGX6hla3-7A', interabangUrl: 'https://interabangbooks.com/book/9780544577879' },
+    book: { title: 'The Complete Cosmicomics', author: 'Italo Calvino', genre: 'Literary Fiction', year: 1965, summary: 'A collection of 12 surreal, playful stories that weave astrophysics and evolutionary biology into everyday human drama, narrated by an ageless being who witnessed the entire history of the universe.', coverImageUrl: 'https://assets.dmagstatic.com/wp-content/uploads/2026/06/Cosmicomics-.webp', bookshopUrl: 'https://go.skimresources.com?id=254083X1738117&xs=1&url=https%3A%2F%2Fbookshop.org%2Fp%2Fbooks%2Fthe-complete-cosmicomics-italo-calvino%2F104c45fea82bb150%3Fean%3D9780544577879%26next%3Dt&sref=summer-reading-guide', bnUrl: 'https://on.ltk.com/+eVgw-ugAfWjcAUTVkI0dQw', amazonUrl: 'https://on.ltk.com/+2Fli8zjvGEAIGX6hla3-7A', interabangUrl: 'https://interabangbooks.com/book/9780544577879' },
     shortQuote: 'Surreal, playful stories that weave astrophysics into everyday human drama. One of Calvino\'s most inventive works.',
     fullQuote: 'Surreal, playful stories that weave astrophysics into everyday human drama. One of Calvino\'s most inventive works.',
   },
@@ -339,7 +341,7 @@ const RAW: Raw[] = [
   },
   {
     name: 'Drew Dawson', role: 'Co-owner, Bird\'s Bookstore', headshotUrl: '',
-    book: { title: 'Memories of the Future', author: 'Sigizmund Krzhizhanovsky', genre: 'Time Travel & Speculative Fiction', year: 1929, summary: 'A collection exploring authoritarian control, human alienation, and philosophical absurdism through mind-bending, fantastical narratives set in Soviet Russia.', coverImageUrl: 'https://assets.dmagstatic.com/wp-content/uploads/2026/06/Memories-of-the-Future-Sigizmund-Krzhizhanovsky.webp', bookshopUrl: 'https://go.skimresources.com?id=254083X1738117&xs=1&url=https%3A%2F%2Fbookshop.org%2Fp%2Fbooks%2Fmemories-of-the-future-sigizmund-krzhizhanovsky%2F44d1a91c3896cd42%3Fean%3D9781590173190%26next%3Dt&sref=summer-reading-guide', bnUrl: 'https://on.ltk.com/+uH7vS5_HdBfiaSkWeqRwXw', amazonUrl: 'https://on.ltk.com/+7rSy-xxATeIg2QzTfo1oow', interabangUrl: 'https://interabangbooks.com/book/9781590173190' },
+    book: { title: 'Memories of the Future', author: 'Sigizmund Krzhizhanovsky', genre: 'Time Travel & Speculative Fiction', year: 1929, summary: 'A collection exploring authoritarian control, human alienation, and philosophical absurdism through mind-bending, fantastical narratives set in Soviet Russia.', coverImageUrl: 'https://assets.dmagstatic.com/wp-content/uploads/2026/06/Memories-of-the-Future-Sigizmund-Krzhizhanovsky.webp', bookshopUrl: 'https://go.skimresources.com?id=254083X1738117&xs=1&url=https%3A%2F%2Fbookshop.org%2Fp%2Fbooks%2Fmemories-of-the-future-sigizmund-krzhizhanovsky%2F44d1a91c3896cd42%3Fean%3D9781590173190%26next%3Dt&sref=summer-reading-guide', bnUrl: 'https://on.ltk.com/+uH7vS5_HdBfiaSkWeqRwXw', amazonUrl: 'https://www.amazon.com/Memories-Future-Review-Books-Classics/dp/1590173198/', interabangUrl: 'https://interabangbooks.com/book/9781590173190' },
     shortQuote: 'Mind-bending fantastical narratives exploring authoritarian control and alienation — written in the 1920s but feeling urgently contemporary.',
     fullQuote: 'Mind-bending fantastical narratives exploring authoritarian control and alienation — written in the 1920s but feeling urgently contemporary.',
   },

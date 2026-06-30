@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { READS, LATEST_PICK, GENRE_COLORS, GENRE_SHORT_LABELS, Genre } from '../data/reads';
 import type { Recommender } from '../data/reads';
-import { BookOpen, ArrowRight, ChevronRight } from 'lucide-react';
+import { BookOpen, ArrowRight, ChevronRight, Sparkles } from 'lucide-react';
+import { QuizModal } from './QuizModal';
 import heroImage from '../../imports/summer-reads-illustration.jpg';
 import { useIsMobile } from '../utils/useIsMobile';
 
@@ -70,6 +71,7 @@ type Props = { onSelectPick: (id: string) => void };
 
 export function HubPage({ onSelectPick }: Props) {
   const [activeGenre, setActiveGenre] = useState<Genre | 'All'>('All');
+  const [quizOpen, setQuizOpen] = useState(false);
   const isMobile = useIsMobile();
 
   const filtered = READS.filter(r =>
@@ -202,8 +204,41 @@ export function HubPage({ onSelectPick }: Props) {
           </div>
         )}
 
+        {/* ── Quiz CTA ── */}
+        <div style={{
+          margin: '1.75rem 0',
+          padding: isMobile ? '1.25rem' : '1.25rem 1.75rem',
+          border: '1px solid #e5e5e5',
+          borderLeft: '3px solid #FF291B',
+          borderRadius: 10,
+          display: 'flex', alignItems: 'center', justifyContent: 'space-between',
+          gap: 16, flexWrap: 'wrap',
+          background: '#fff',
+        }}>
+          <div>
+            <p style={{ fontSize: 15, fontWeight: 600, color: C.text, margin: '0 0 2px',
+              fontFamily: 'Fraunces, Georgia, serif' }}>
+              Not sure what to read?
+            </p>
+            <p style={{ fontSize: 13, color: C.textMuted, margin: 0 }}>
+              Answer 3 quick questions and we'll match you with your perfect summer book.
+            </p>
+          </div>
+          <button onClick={() => setQuizOpen(true)}
+            style={{ display: 'inline-flex', alignItems: 'center', gap: 7,
+              padding: '10px 18px', borderRadius: 8, background: '#FF291B',
+              color: '#fff', border: 'none', cursor: 'pointer', fontSize: 14,
+              fontWeight: 600, fontFamily: 'inherit', flexShrink: 0,
+              transition: 'opacity 0.15s' }}
+            onMouseEnter={e => e.currentTarget.style.opacity = '0.88'}
+            onMouseLeave={e => e.currentTarget.style.opacity = '1'}>
+            <Sparkles size={15} />
+            Find my book
+          </button>
+        </div>
+
         {/* ── Filter ── */}
-        <div style={{ padding: '1.5rem 0 0.875rem' }}>
+        <div style={{ padding: '0 0 0.875rem' }}>
           <div style={{ display: 'flex', gap: 6, overflowX: 'auto', paddingBottom: 4,
             scrollbarWidth: 'none', WebkitOverflowScrolling: 'touch' } as React.CSSProperties}>
             {(['All', ...GENRES] as (Genre | 'All')[]).map(g => (
@@ -232,6 +267,8 @@ export function HubPage({ onSelectPick }: Props) {
           )}
         </div>
       </div>
+
+      {quizOpen && <QuizModal onClose={() => setQuizOpen(false)} />}
     </div>
   );
 }

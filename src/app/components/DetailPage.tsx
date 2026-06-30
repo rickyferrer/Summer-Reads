@@ -160,11 +160,6 @@ export function DetailPage({ pickId, onBack, onSelectPick }: Props) {
                 {isMobile ? 'All picks' : 'Summer Reads 2026'}
               </span>
             </button>
-            {!isMobile && (
-              <span style={{ fontSize: 11, letterSpacing: '0.06em', textTransform: 'uppercase', color: C.textMuted, flexShrink: 0 }}>
-                Pick #{String(pick.pickNumber).padStart(2, '0')} of {READS.length}
-              </span>
-            )}
           </div>
         </div>
       </div>
@@ -194,27 +189,29 @@ export function DetailPage({ pickId, onBack, onSelectPick }: Props) {
               fontWeight: 600, color: C.text, margin: '0 0 4px', letterSpacing: '-0.01em' }}>
               {pick.book.title}
             </h2>
-            <div style={{ fontSize: 13, color: C.textMuted, marginBottom: '1.25rem' }}>
+            <div style={{ fontSize: 13, color: C.textMuted, marginBottom: '1.5rem' }}>
               {pick.book.author} · {pick.book.year}
             </div>
 
+            {/* Recommender attribution — above the quote so users know who's speaking */}
+            <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 8 }}>
+              <Avatar pick={pick} size={36} />
+              <div>
+                <div style={{ fontSize: 10, letterSpacing: '0.08em', textTransform: 'uppercase',
+                  color: C.textMuted, marginBottom: 2 }}>Recommended by</div>
+                <div style={{ fontSize: 14, fontWeight: 600, color: C.text }}>{pick.name}</div>
+                <div style={{ fontSize: 12, color: C.textMuted }}>{pick.role}</div>
+              </div>
+            </div>
+
             {/* Quote block */}
-            <div style={{ background: C.white, borderRadius: 12, padding: '18px 20px 18px 36px',
+            <div style={{ background: C.creamDeep, borderRadius: 12, padding: '18px 20px 18px 36px',
               position: 'relative', marginBottom: '1.25rem', border: `0.5px solid ${C.border}` }}>
               <span style={{ position: 'absolute', top: 4, left: 12, fontSize: 56, lineHeight: 1,
-                color: C.border, fontFamily: 'Fraunces, Georgia, serif' }}>{'“'}</span>
+                color: C.border, fontFamily: 'Fraunces, Georgia, serif' }}>{'”'}</span>
               <p style={{ fontSize: 15, lineHeight: 1.75, color: C.textMid, fontStyle: 'italic', margin: 0 }}>
                 {pick.fullQuote}
               </p>
-              {/* Byline */}
-              <div style={{ display: 'flex', alignItems: 'center', gap: 9, marginTop: 14,
-                paddingTop: 12, borderTop: `0.5px solid ${C.border}` }}>
-                <Avatar pick={pick} size={30} />
-                <div style={{ minWidth: 0 }}>
-                  <span style={{ fontSize: 13, fontWeight: 500, color: C.text }}>{pick.name}</span>
-                  <span style={{ fontSize: 12, color: C.textMuted }}> · {pick.role.split('·')[0].trim()}</span>
-                </div>
-              </div>
             </div>
 
             {/* CTA */}
