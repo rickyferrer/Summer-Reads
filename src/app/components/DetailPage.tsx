@@ -171,47 +171,6 @@ export function DetailPage({ pickId, onBack, onSelectPick }: Props) {
 
       <div style={{ maxWidth: 900, margin: '0 auto', padding: isMobile ? '1.5rem 1rem 3rem' : '2.5rem 2rem 4rem' }}>
 
-        {/* ── Recommender hero ── */}
-        <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : '180px 1fr',
-          gap: isMobile ? '1rem' : '2rem', alignItems: 'start', marginBottom: '2rem' }}>
-
-          {/* Face col */}
-          <div style={{ display: 'flex', flexDirection: isMobile ? 'row' : 'column',
-            alignItems: 'center', gap: isMobile ? 14 : 12 }}>
-            <Avatar pick={pick} size={isMobile ? 80 : 160} radius={isMobile ? '50%' : 12} />
-            {isMobile && (
-              <div style={{ minWidth: 0 }}>
-                <span style={{ display: 'inline-flex', alignItems: 'center', gap: 4, fontSize: 10,
-                  fontWeight: 500, padding: '2px 8px', borderRadius: 999, background: C.creamDeep,
-                  color: C.textMid, marginBottom: 6, border: `0.5px solid ${C.border}` }}>
-                  <BookOpen size={10} /> Summer Reads 2026
-                </span>
-                <h1 style={{ fontFamily: "'Fraunces', serif", fontSize: 22, fontWeight: 700,
-                  color: C.text, lineHeight: 1.1, margin: '0 0 3px' }}>{pick.name}</h1>
-                <div style={{ fontSize: 12, color: C.textMuted }}>{pick.role.split('·')[0].trim()}</div>
-              </div>
-            )}
-          </div>
-
-          {/* Info col — desktop only */}
-          {!isMobile && (
-            <div style={{ paddingTop: 4 }}>
-              <span style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: 11,
-                fontWeight: 500, padding: '3px 10px', borderRadius: 999, background: C.creamDeep,
-                color: C.textMid, marginBottom: 10, border: `0.5px solid ${C.border}` }}>
-                <BookOpen size={11} /> Summer Reads 2026
-              </span>
-              <h1 style={{ fontFamily: "'Fraunces', serif", fontSize: 32, fontWeight: 700,
-                color: C.text, lineHeight: 1.1, margin: '0 0 4px', letterSpacing: '-0.01em' }}>
-                {pick.name}
-              </h1>
-              <div style={{ fontSize: 14, color: C.textMuted }}>{pick.role}</div>
-            </div>
-          )}
-        </div>
-
-        <hr style={{ border: 'none', borderTop: `0.5px solid ${C.border}`, margin: '0 0 2rem' }} />
-
         {/* ── Book section ── */}
         <div style={{ display: 'grid', gridTemplateColumns: isMobile ? '1fr' : '200px 1fr',
           gap: isMobile ? '1.5rem' : '2.5rem', alignItems: 'start', marginBottom: '2rem' }}>
@@ -243,7 +202,7 @@ export function DetailPage({ pickId, onBack, onSelectPick }: Props) {
             <div style={{ background: C.white, borderRadius: 12, padding: '18px 20px 18px 36px',
               position: 'relative', marginBottom: '1.25rem', border: `0.5px solid ${C.border}` }}>
               <span style={{ position: 'absolute', top: 4, left: 12, fontSize: 56, lineHeight: 1,
-                color: C.border, fontFamily: "'Fraunces', Georgia, serif" }}>{'"'}</span>
+                color: C.border, fontFamily: 'Fraunces, Georgia, serif' }}>{'“'}</span>
               <p style={{ fontSize: 15, lineHeight: 1.75, color: C.textMid, fontStyle: 'italic', margin: 0 }}>
                 {pick.fullQuote}
               </p>
@@ -285,7 +244,7 @@ export function DetailPage({ pickId, onBack, onSelectPick }: Props) {
           <span style={{ fontSize: 13, color: C.textMid, marginRight: 4 }}>Share this pick</span>
           {[
             { label: 'X / Twitter', icon: <Twitter size={13} />, href: `https://twitter.com/intent/tweet?text=${tweetText}` },
-            { label: 'LinkedIn',    icon: <Linkedin size={13} />, href: '#' },
+            { label: 'LinkedIn',    icon: <Linkedin size={13} />, href: `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(window.location.href)}` },
             { label: 'Email',       icon: <Mail size={13} />,    href: `mailto:?subject=Summer Reads 2026: ${pick.book.title}&body=${pick.fullQuote}` },
           ].map(({ label, icon, href }) => (
             <a key={label} href={href} target="_blank" rel="noreferrer"
