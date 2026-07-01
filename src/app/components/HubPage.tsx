@@ -106,13 +106,13 @@ export function HubPage({ onSelectPick }: Props) {
           </div>
         </>
       ) : (
-        <div style={{ position: 'relative', width: '100%', overflow: 'hidden', maxHeight: 540 }}>
+        <div style={{ position: 'relative', width: '100%', overflow: 'hidden', maxHeight: 380 }}>
           <img src={heroImage} alt="Rooftop pool summer reading scene"
-            style={{ width: '100%', display: 'block', objectFit: 'cover', maxHeight: 540 }} />
+            style={{ width: '100%', display: 'block', objectFit: 'cover', maxHeight: 380 }} />
           {/* Light scrim for text legibility */}
           <div style={{ position: 'absolute', inset: 0,
             background: 'rgba(255,255,255,0.08)' }} />
-          <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, height: '35%',
+          <div style={{ position: 'absolute', bottom: 0, left: 0, right: 0, height: '40%',
             background: `linear-gradient(to bottom, transparent, ${C.cream})` }} />
           {/* Text anchored to the bottom of the hero, centered */}
           <div style={{
@@ -120,27 +120,28 @@ export function HubPage({ onSelectPick }: Props) {
             display: 'flex', flexDirection: 'column',
             alignItems: 'center', justifyContent: 'flex-end',
             textAlign: 'center',
-            paddingBottom: '2.75rem',
+            paddingBottom: '2rem',
           }}>
-            <div style={{ maxWidth: 360 }}>
+            <div style={{ maxWidth: 480 }}>
               <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 10,
-                letterSpacing: '0.1em', textTransform: 'uppercase', color: C.textMuted, marginBottom: '0.875rem',
+                letterSpacing: '0.1em', textTransform: 'uppercase', color: C.textMuted, marginBottom: '0.75rem',
                 background: 'rgba(255,255,255,0.82)', borderRadius: 999,
                 padding: '4px 14px', border: `0.5px solid ${C.border}` }}>
                 <BookOpen size={9} /><span>Summer reads · 2026</span>
               </div>
               <h1 style={{
-                fontFamily: "'Fraunces', serif", fontSize: 'clamp(2.2rem, 4.5vw, 4rem)',
+                fontFamily: "'Fraunces', serif", fontSize: 'clamp(1.9rem, 3.5vw, 3rem)',
                 fontWeight: 700, lineHeight: 1.05, letterSpacing: '-0.02em',
-                color: C.charcoal, margin: '0 0 0.875rem',
+                color: C.charcoal, margin: '0 0 0.75rem',
               }}>
-                What Dallas Is Reading This Summer
+                What Dallas Is Reading<br />This Summer
               </h1>
               <p style={{
-                fontSize: 19, color: C.textMid, lineHeight: 1.65, margin: 0,
+                fontSize: 16, color: C.textMid, lineHeight: 1.6, margin: 0,
                 textShadow: '0 1px 4px rgba(255,255,255,0.6)',
               }}>
-                We asked some of the city's savviest readers for the novels and books that were made to be devoured in the summertime.
+                We asked some of the city's savviest readers for the novels and books
+                that were made to be devoured in the summertime.
               </p>
             </div>
           </div>
