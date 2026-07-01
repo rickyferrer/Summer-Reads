@@ -310,7 +310,7 @@ const RAW: Raw[] = [
     fullQuote: 'Describes the history of information and connections, and covers tech progress toward and beyond the AI of today. It\'s scary.',
   },
   {
-    name: 'Brian Bolke', role: 'Founder, Conservatory · Style Guru', headshotUrl: '',
+    name: 'Brian Bolke', role: 'Founder, The Conservatory · Style Guru', headshotUrl: '',
     book: { title: 'They All Came to Barneys', author: 'Gene Pressman', genre: 'Business, Careers & Success', year: 2022, summary: 'Gene Pressman chronicles how his family transformed Barneys from a discount shop into a global fashion empire, shaping culture alongside industry icons until ambition threatened its downfall.', coverImageUrl: 'https://assets.dmagstatic.com/wp-content/uploads/2026/06/They-All-Came-To-Barneys-By-Gene-Pressman-.webp', bookshopUrl: 'https://go.skimresources.com?id=254083X1738117&xs=1&url=https%3A%2F%2Fbookshop.org%2Fp%2Fbooks%2Fthey-all-came-to-barneys-a-personal-history-of-the-world-s-greatest-store-gene-pressman%2Fd399a5b8ff6b92ab%3Fean%3D9780593654798%26next%3Dt&sref=summer-reading-guide', bnUrl: 'https://on.ltk.com/+cuVaxRvlOUwYT64gtToh8w', amazonUrl: 'https://on.ltk.com/+vkl5Igo6xBL-qYgym_JkjA', interabangUrl: 'https://interabangbooks.com/book/9780593654798' },
     shortQuote: 'Perfect for planes, trains, and automobiles. A personal connection to Barneys — it was a place that made a young dreamer from the suburbs feel important and somehow seen.',
     fullQuote: 'Perfect for planes, trains, and automobiles. A personal connection to Barneys — it was a place that made a young dreamer from the suburbs feel important and somehow seen.',
