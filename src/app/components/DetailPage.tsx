@@ -88,7 +88,7 @@ function VendorDropdown({ bookshopUrl, bnUrl, amazonUrl, interabangUrl }: {
     <div ref={ref} style={{ position: 'relative', display: 'inline-block' }}>
       <button onClick={() => setOpen(o => !o)}
         style={{ display: 'inline-flex', alignItems: 'center', gap: 8,
-          fontSize: 14, fontWeight: 500, padding: '10px 18px', borderRadius: 8,
+          fontSize: 18, fontWeight: 500, padding: '10px 18px', borderRadius: 8,
           background: C.charcoal, color: C.cream, border: 'none', cursor: 'pointer',
           fontFamily: 'inherit', transition: 'opacity 0.15s' }}
         onMouseEnter={e => e.currentTarget.style.opacity = '0.88'}
@@ -110,8 +110,8 @@ function VendorDropdown({ bookshopUrl, bnUrl, amazonUrl, interabangUrl }: {
               onMouseEnter={e => (e.currentTarget.style.background = C.cream)}
               onMouseLeave={e => (e.currentTarget.style.background = 'transparent')}>
               <div>
-                <div style={{ fontSize: 13, fontWeight: 500 }}>{v.name}</div>
-                <div style={{ fontSize: 11, color: C.textMuted, marginTop: 1 }}>{v.desc}</div>
+                <div style={{ fontSize: 18, fontWeight: 500 }}>{v.name}</div>
+                <div style={{ fontSize: 18, color: C.textMuted, marginTop: 1 }}>{v.desc}</div>
               </div>
               <ExternalLink size={12} color={C.textMuted} />
             </a>
@@ -129,13 +129,18 @@ export function DetailPage({ pickId, onBack, onSelectPick }: Props) {
   const [copied, setCopied] = useState(false);
   const isMobile = useIsMobile();
 
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, []);
+
   if (!pick) return null;
 
   const genreColor = GENRE_COLORS[pick.book.genre];
   const nearbyPublished = PUBLISHED_READS.filter(r => r.id !== pickId).slice(-4).reverse();
 
   function copyLink() {
-    navigator.clipboard.writeText(window.location.href).catch(() => {});
+    const url = `${window.location.origin}${window.location.pathname}#${pick.id}`;
+    navigator.clipboard.writeText(url).catch(() => {});
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   }
@@ -152,7 +157,7 @@ export function DetailPage({ pickId, onBack, onSelectPick }: Props) {
         <div style={{ maxWidth: 900, margin: '0 auto', padding: isMobile ? '0 1rem' : '0 2rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: 52, gap: 8 }}>
             <button onClick={onBack}
-              style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 13, color: C.textMid,
+              style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 18, color: C.textMid,
                 background: 'none', border: 'none', cursor: 'pointer', padding: 0,
                 fontFamily: 'inherit', flexShrink: 0 }}>
               <ArrowLeft size={15} />
@@ -180,27 +185,27 @@ export function DetailPage({ pickId, onBack, onSelectPick }: Props) {
 
           {/* Book info */}
           <div style={{ paddingTop: 4 }}>
-            <span style={{ display: 'inline-block', fontSize: 11, fontWeight: 500,
+            <span style={{ display: 'inline-block', fontSize: 18, fontWeight: 500,
               padding: '3px 10px', borderRadius: 999, marginBottom: 10,
               background: genreColor.bg, color: genreColor.text }}>
               {pick.book.genre}
             </span>
-            <h2 style={{ fontFamily: "'Fraunces', serif", fontSize: isMobile ? 20 : 24,
-              fontWeight: 600, color: C.text, margin: '0 0 4px', letterSpacing: '-0.01em' }}>
+            <h2 style={{ fontFamily: "'Fraunces', serif", fontSize: isMobile ? 28 : 36,
+              fontWeight: 600, color: C.text, margin: '0 0 4px', letterSpacing: '-0.02em', lineHeight: 1.1 }}>
               {pick.book.title}
             </h2>
-            <div style={{ fontSize: 13, color: C.textMuted, marginBottom: '1.5rem' }}>
+            <div style={{ fontSize: 16, color: C.textMuted, marginBottom: '1.5rem' }}>
               {pick.book.author} · {pick.book.year}
             </div>
 
             {/* Recommender attribution — above the quote so users know who's speaking */}
             <div style={{ display: 'flex', alignItems: 'center', gap: 10, marginBottom: 8 }}>
-              <Avatar pick={pick} size={36} />
+              <Avatar pick={pick} size={40} />
               <div>
-                <div style={{ fontSize: 10, letterSpacing: '0.08em', textTransform: 'uppercase',
+                <div style={{ fontSize: 11, letterSpacing: '0.08em', textTransform: 'uppercase',
                   color: C.textMuted, marginBottom: 2 }}>Recommended by</div>
-                <div style={{ fontSize: 14, fontWeight: 600, color: C.text }}>{pick.name}</div>
-                <div style={{ fontSize: 12, color: C.textMuted }}>{pick.role}</div>
+                <div style={{ fontSize: 22, fontWeight: 600, color: C.text }}>{pick.name}</div>
+                <div style={{ fontSize: 14, color: C.textMuted }}>{pick.role}</div>
               </div>
             </div>
 
@@ -209,7 +214,7 @@ export function DetailPage({ pickId, onBack, onSelectPick }: Props) {
               position: 'relative', marginBottom: '1.25rem', border: `0.5px solid ${C.border}` }}>
               <span style={{ position: 'absolute', top: 4, left: 12, fontSize: 56, lineHeight: 1,
                 color: C.border, fontFamily: 'Fraunces, Georgia, serif' }}>{'”'}</span>
-              <p style={{ fontSize: 15, lineHeight: 1.75, color: C.textMid, fontStyle: 'italic', margin: 0 }}>
+              <p style={{ fontSize: 19, lineHeight: 1.75, color: C.textMid, fontStyle: 'italic', margin: 0 }}>
                 {pick.fullQuote}
               </p>
             </div>
@@ -224,12 +229,12 @@ export function DetailPage({ pickId, onBack, onSelectPick }: Props) {
               />
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: 5,
-              fontSize: 11, color: C.textMuted, marginTop: 10 }}>
+              fontSize: 18, color: C.textMuted, marginTop: 10 }}>
               <ExternalLink size={12} />
               Affiliate link — we earn a small commission at no cost to you
             </div>
 
-            <p style={{ fontSize: 14, lineHeight: 1.75, color: C.textMid, marginTop: '1.25rem' }}>
+            <p style={{ fontSize: 18, lineHeight: 1.75, color: C.textMid, marginTop: '1.25rem' }}>
               {pick.book.summary}
             </p>
           </div>
@@ -240,9 +245,9 @@ export function DetailPage({ pickId, onBack, onSelectPick }: Props) {
         <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap', marginBottom: '2rem' }}>
           <span style={{ fontSize: 13, color: C.textMid, marginRight: 4 }}>Share this pick</span>
           {[
-            { label: 'X / Twitter', icon: <Twitter size={13} />, href: `https://twitter.com/intent/tweet?text=${tweetText}` },
-            { label: 'LinkedIn',    icon: <Linkedin size={13} />, href: `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(window.location.href)}` },
-            { label: 'Email',       icon: <Mail size={13} />,    href: `mailto:?subject=Summer Reads 2026: ${pick.book.title}&body=${pick.fullQuote}` },
+            { label: 'X / Twitter', icon: <Twitter size={12} />, href: `https://twitter.com/intent/tweet?text=${tweetText}` },
+            { label: 'LinkedIn',    icon: <Linkedin size={12} />, href: `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(`${window.location.origin}${window.location.pathname}#${pick.id}`)}` },
+            { label: 'Email',       icon: <Mail size={12} />,    href: `mailto:?subject=Summer Reads 2026: ${pick.book.title}&body=${pick.fullQuote}` },
           ].map(({ label, icon, href }) => (
             <a key={label} href={href} target="_blank" rel="noreferrer"
               style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: 12,
@@ -259,7 +264,7 @@ export function DetailPage({ pickId, onBack, onSelectPick }: Props) {
               padding: '5px 12px', borderRadius: 999, border: `0.5px solid ${C.border}`,
               background: copied ? '#D8F0F4' : 'transparent', color: copied ? C.pool : C.textMid,
               cursor: 'pointer', transition: 'all 0.15s', fontFamily: 'inherit' }}>
-            {copied ? <Check size={13} /> : <Copy size={13} />}
+            {copied ? <Check size={12} /> : <Copy size={12} />}
             {copied ? 'Copied!' : 'Copy link'}
           </button>
         </div>
@@ -269,13 +274,13 @@ export function DetailPage({ pickId, onBack, onSelectPick }: Props) {
           justifyContent: 'space-between', flexWrap: 'wrap' }}>
           {pick.pickNumber > 1 && (
             <button onClick={() => onSelectPick(READS[pick.pickNumber - 2].id)}
-              style={{ display: 'flex', alignItems: 'center', gap: 8, padding: '10px 16px',
+              style={{ display: 'flex', alignItems: 'center', gap: 8, padding: '8px 14px',
                 border: `0.5px solid ${C.border}`, borderRadius: 8, background: C.white,
                 cursor: 'pointer', fontSize: 13, color: C.textMid, fontFamily: 'inherit',
                 transition: 'border-color 0.15s' }}
               onMouseEnter={e => e.currentTarget.style.borderColor = C.charcoal}
               onMouseLeave={e => e.currentTarget.style.borderColor = C.border}>
-              <ArrowLeft size={14} />
+              <ArrowLeft size={13} />
               <span>
                 <div style={{ fontSize: 10, color: C.textMuted, textAlign: 'left' }}>Previous</div>
                 <div>{READS[pick.pickNumber - 2].name}</div>
@@ -284,7 +289,7 @@ export function DetailPage({ pickId, onBack, onSelectPick }: Props) {
           )}
           {pick.pickNumber < READS.length && (
             <button onClick={() => onSelectPick(READS[pick.pickNumber].id)}
-              style={{ display: 'flex', alignItems: 'center', gap: 8, padding: '10px 16px',
+              style={{ display: 'flex', alignItems: 'center', gap: 8, padding: '8px 14px',
                 border: `0.5px solid ${C.border}`, borderRadius: 8, background: C.white,
                 cursor: 'pointer', fontSize: 13, color: C.textMid, fontFamily: 'inherit',
                 marginLeft: 'auto', transition: 'border-color 0.15s' }}
@@ -294,7 +299,7 @@ export function DetailPage({ pickId, onBack, onSelectPick }: Props) {
                 <div style={{ fontSize: 10, color: C.textMuted }}>Next</div>
                 <div>{READS[pick.pickNumber].name}</div>
               </span>
-              <ArrowRight size={14} />
+              <ArrowRight size={13} />
             </button>
           )}
         </div>
@@ -311,7 +316,7 @@ export function DetailPage({ pickId, onBack, onSelectPick }: Props) {
                 cursor: 'pointer', textAlign: 'left', fontFamily: 'inherit', transition: 'border-color 0.15s' }}
               onMouseEnter={e => e.currentTarget.style.borderColor = C.charcoal}
               onMouseLeave={e => e.currentTarget.style.borderColor = C.border}>
-              <Avatar pick={r} size={36} />
+              <Avatar pick={r} size={32} />
               <div style={{ minWidth: 0 }}>
                 <div style={{ fontSize: 13, fontWeight: 500, color: C.text,
                   whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{r.name}</div>
@@ -326,9 +331,9 @@ export function DetailPage({ pickId, onBack, onSelectPick }: Props) {
               cursor: 'pointer', textAlign: 'left', fontFamily: 'inherit', transition: 'border-color 0.15s' }}
             onMouseEnter={e => e.currentTarget.style.borderColor = C.charcoal}
             onMouseLeave={e => e.currentTarget.style.borderColor = C.border}>
-            <div style={{ width: 36, height: 36, borderRadius: '50%', background: C.border,
+            <div style={{ width: 32, height: 32, borderRadius: '50%', background: C.border,
               display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0 }}>
-              <BookOpen size={15} color={C.textMuted} />
+              <BookOpen size={13} color={C.textMuted} />
             </div>
             <div>
               <div style={{ fontSize: 13, fontWeight: 500, color: C.text }}>View all {READS.length} picks</div>

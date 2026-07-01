@@ -94,13 +94,13 @@ export function HubPage({ onSelectPick }: Props) {
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: 5, fontSize: 10,
               letterSpacing: '0.1em', textTransform: 'uppercase', color: C.textMuted, marginBottom: '0.875rem',
               background: C.creamDeep, borderRadius: 999, padding: '3px 12px', border: `0.5px solid ${C.border}` }}>
-              <BookOpen size={10} /><span>Summer reads · 2026</span>
+              <BookOpen size={9} /><span>Summer reads · 2026</span>
             </div>
             <h1 style={{ fontFamily: "'Fraunces', serif", fontSize: '2.5rem', fontWeight: 700,
               lineHeight: 1.0, letterSpacing: '-0.02em', color: C.charcoal, margin: '0 0 0.75rem' }}>
               What Dallas Is Reading This Summer
             </h1>
-            <p style={{ fontSize: 14, color: C.textMid, lineHeight: 1.65, margin: 0 }}>
+            <p style={{ fontSize: 19, color: C.textMid, lineHeight: 1.65, margin: 0 }}>
               We asked some of the city's savviest readers for the novels and books that were made to be devoured in the summertime.
             </p>
           </div>
@@ -123,11 +123,11 @@ export function HubPage({ onSelectPick }: Props) {
             paddingBottom: '2.75rem',
           }}>
             <div style={{ maxWidth: 360 }}>
-              <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 11,
+              <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 10,
                 letterSpacing: '0.1em', textTransform: 'uppercase', color: C.textMuted, marginBottom: '0.875rem',
                 background: 'rgba(255,255,255,0.82)', borderRadius: 999,
                 padding: '4px 14px', border: `0.5px solid ${C.border}` }}>
-                <BookOpen size={11} /><span>Summer reads · 2026</span>
+                <BookOpen size={9} /><span>Summer reads · 2026</span>
               </div>
               <h1 style={{
                 fontFamily: "'Fraunces', serif", fontSize: 'clamp(2.2rem, 4.5vw, 4rem)',
@@ -137,7 +137,7 @@ export function HubPage({ onSelectPick }: Props) {
                 What Dallas Is Reading This Summer
               </h1>
               <p style={{
-                fontSize: 14, color: C.textMid, lineHeight: 1.65, margin: 0,
+                fontSize: 19, color: C.textMid, lineHeight: 1.65, margin: 0,
                 textShadow: '0 1px 4px rgba(255,255,255,0.6)',
               }}>
                 We asked some of the city's savviest readers for the novels and books that were made to be devoured in the summertime.
@@ -153,7 +153,7 @@ export function HubPage({ onSelectPick }: Props) {
         {/* ── Today's pick ── */}
         {LATEST_PICK && (
           <div style={{ paddingBottom: '2rem', borderBottom: `0.5px solid ${C.border}` }}>
-            <div style={{ fontSize: 10, letterSpacing: '0.1em', textTransform: 'uppercase',
+            <div style={{ fontSize: 11, letterSpacing: '0.1em', textTransform: 'uppercase',
               color: C.pool, fontWeight: 700, marginBottom: 12,
               display: 'flex', alignItems: 'center', gap: 6 }}>
               <span style={{ width: 6, height: 6, borderRadius: '50%', background: C.pool, display: 'inline-block' }} />
@@ -170,15 +170,15 @@ export function HubPage({ onSelectPick }: Props) {
               onMouseLeave={e => { e.currentTarget.style.transform = 'translateY(0)';
                 e.currentTarget.style.boxShadow = '0 2px 12px rgba(28,32,40,0.06)'; }}>
               <div style={{ padding: isMobile ? '1.25rem' : '2rem', display: 'flex', flexDirection: 'column', gap: 14 }}>
-                <span style={{ fontSize: 10, letterSpacing: '0.08em', textTransform: 'uppercase', color: C.textMuted }}>
+                <span style={{ fontSize: 11, letterSpacing: '0.08em', textTransform: 'uppercase', color: C.textMuted }}>
                   {LATEST_PICK.book.genre}
                 </span>
                 <div style={{ display: 'flex', alignItems: 'flex-start', gap: 12 }}>
-                  <Avatar pick={LATEST_PICK} size={48} />
+                  <Avatar pick={LATEST_PICK} size={44} />
                   <div>
-                    <div style={{ fontFamily: "'Fraunces', serif", fontSize: isMobile ? 18 : 22,
+                    <div style={{ fontFamily: "'Fraunces', serif", fontSize: isMobile ? 16 : 20,
                       fontWeight: 600, color: C.text, lineHeight: 1.15 }}>{LATEST_PICK.name}</div>
-                    <div style={{ fontSize: 12, color: C.textMuted, marginTop: 2 }}>
+                    <div style={{ fontSize: 13, color: C.textMuted, marginTop: 2 }}>
                       {isMobile ? LATEST_PICK.role.split('·')[0].trim() : LATEST_PICK.role}
                     </div>
                   </div>
@@ -189,7 +189,7 @@ export function HubPage({ onSelectPick }: Props) {
                 </blockquote>
                 <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6,
                   fontSize: 13, fontWeight: 500, color: C.pool }}>
-                  Read full pick <ArrowRight size={14} />
+                  Read full pick <ArrowRight size={13} />
                 </div>
               </div>
               {!isMobile && (
@@ -226,8 +226,8 @@ export function HubPage({ onSelectPick }: Props) {
           </div>
           <button onClick={() => setQuizOpen(true)}
             style={{ display: 'inline-flex', alignItems: 'center', gap: 7,
-              padding: '10px 18px', borderRadius: 8, background: '#FF291B',
-              color: '#fff', border: 'none', cursor: 'pointer', fontSize: 14,
+              padding: '9px 16px', borderRadius: 8, background: '#FF291B',
+              color: '#fff', border: 'none', cursor: 'pointer', fontSize: 13,
               fontWeight: 600, fontFamily: 'inherit', flexShrink: 0,
               transition: 'opacity 0.15s' }}
             onMouseEnter={e => e.currentTarget.style.opacity = '0.88'}
@@ -243,7 +243,7 @@ export function HubPage({ onSelectPick }: Props) {
             scrollbarWidth: 'none', WebkitOverflowScrolling: 'touch' } as React.CSSProperties}>
             {(['All', ...GENRES] as (Genre | 'All')[]).map(g => (
               <button key={g} onClick={() => setActiveGenre(g)}
-                style={{ fontSize: 12, padding: '6px 14px', borderRadius: 999, cursor: 'pointer',
+                style={{ fontSize: 12, padding: '5px 13px', borderRadius: 999, cursor: 'pointer',
                   border: '0.5px solid', flexShrink: 0, fontFamily: 'inherit',
                   borderColor: activeGenre === g ? C.pool : C.border,
                   background: activeGenre === g ? C.pool : 'transparent',
@@ -261,7 +261,7 @@ export function HubPage({ onSelectPick }: Props) {
           gap: isMobile ? 10 : 14, paddingBottom: '4rem' }}>
           {filtered.map(pick => <PickCard key={pick.id} pick={pick} onSelect={onSelectPick} isMobile={isMobile} />)}
           {filtered.length === 0 && (
-            <div style={{ gridColumn: '1/-1', textAlign: 'center', padding: '5rem 0', color: C.textMuted, fontSize: 14 }}>
+            <div style={{ gridColumn: '1/-1', textAlign: 'center', padding: '5rem 0', color: C.textMuted, fontSize: 18 }}>
               No picks match your search.
             </div>
           )}
@@ -295,7 +295,7 @@ function PickCard({ pick, onSelect, isMobile }: { pick: Recommender; onSelect: (
           style={{ maxWidth: '100%', maxHeight: '100%', objectFit: 'contain', display: 'block',
             boxShadow: hovered ? '3px 6px 16px rgba(28,32,40,0.22)' : '2px 4px 10px rgba(28,32,40,0.14)',
             transition: 'box-shadow 0.2s', borderRadius: 2 }} />
-        <div style={{ position: 'absolute', top: 6, right: 6, fontSize: 9, fontWeight: 600,
+        <div style={{ position: 'absolute', top: 6, right: 6, fontSize: 10, fontWeight: 600,
           padding: '2px 7px', borderRadius: 999, background: genreColor.bg, color: genreColor.text,
           letterSpacing: '0.04em' }}>
           {GENRE_SHORT_LABELS[pick.book.genre]}
@@ -306,23 +306,23 @@ function PickCard({ pick, onSelect, isMobile }: { pick: Recommender; onSelect: (
       <div style={{ padding: isMobile ? '10px 10px 12px' : '12px 14px 14px',
         display: 'flex', flexDirection: 'column', gap: 7, flex: 1 }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: 7 }}>
-          <Avatar pick={pick} size={26} />
+          <Avatar pick={pick} size={30} />
           <div style={{ minWidth: 0 }}>
-            <div style={{ fontSize: isMobile ? 12 : 13, fontWeight: 500, color: C.text,
+            <div style={{ fontSize: isMobile ? 14 : 15, fontWeight: 600, color: C.text,
               whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{pick.name}</div>
-            <div style={{ fontSize: 9, color: C.textMuted, overflow: 'hidden',
+            <div style={{ fontSize: isMobile ? 12 : 13, color: C.textMuted, overflow: 'hidden',
               textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{pick.role.split('·')[0].trim()}</div>
           </div>
         </div>
         {!isMobile && (
-          <p style={{ fontSize: 11, color: C.textMid, fontStyle: 'italic', lineHeight: 1.55, margin: 0,
+          <p style={{ fontSize: 14, color: C.textMid, fontStyle: 'italic', lineHeight: 1.55, margin: 0,
             overflow: 'hidden', display: '-webkit-box',
             WebkitLineClamp: 2, WebkitBoxOrient: 'vertical' as const }}>
             "{pick.shortQuote}"
           </p>
         )}
         <div style={{ display: 'flex', alignItems: 'center', gap: 3,
-          fontSize: 11, color: C.pool, fontWeight: 500, marginTop: 'auto' }}>
+          fontSize: 13, color: C.pool, fontWeight: 500, marginTop: 'auto' }}>
           Read pick <ChevronRight size={12} />
         </div>
       </div>

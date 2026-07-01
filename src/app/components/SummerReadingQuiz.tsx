@@ -181,7 +181,7 @@ export function SummerReadingQuiz({ onEmailSubmit }: Props) {
   const reset = () => { setAnswers([]); setStep(0); };
 
   return (
-    <div style={{ minHeight: 400, fontFamily: 'Georgia, "Times New Roman", serif', background: '#fff', color: '#111' }}>
+    <div style={{ minHeight: 400, fontFamily: "'Founders Grotesk', -apple-system, BlinkMacSystemFont, sans-serif", background: '#fff', color: '#111' }}>
       {/* Progress bar */}
       <div style={{ height: 3, background: '#e5e5e5' }}>
         <div style={{ height: 3, background: RED, width: `${progress}%`, transition: 'width 0.4s ease' }} />
@@ -231,7 +231,7 @@ function QuestionView({ question, qNum, total, onPick, onBack }: {
             style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between',
               width: '100%', padding: '14px 18px', border: '1px solid #e5e5e5', borderRadius: 10,
               background: '#fff', cursor: 'pointer', textAlign: 'left', fontSize: 16,
-              fontFamily: 'Georgia, serif', color: '#111', transition: 'all 0.15s' }}
+              fontFamily: "'Founders Grotesk', sans-serif", color: '#111', transition: 'all 0.15s' }}
             onMouseEnter={e => { e.currentTarget.style.borderColor = RED; e.currentTarget.style.background = '#fff8f8'; }}
             onMouseLeave={e => { e.currentTarget.style.borderColor = '#e5e5e5'; e.currentTarget.style.background = '#fff'; }}
           >
