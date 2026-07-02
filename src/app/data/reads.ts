@@ -178,7 +178,7 @@ const RAW: Raw[] = [
     fullQuote: 'The unique story of a Swiss-born Harvard professor who co-founded the German Marshall Fund and left a legacy felt on both sides of the Atlantic.',
   },
   {
-    name: 'Mike Pielucci', role: 'Senior Editor, D Magazine', headshotUrl: 'https://assets.dmagstatic.com/wp-content/uploads/2021/12/mike-pielulcci-headshot.png',
+    name: 'Mike Piellucci', role: 'Senior Editor, D Magazine', headshotUrl: 'https://assets.dmagstatic.com/wp-content/uploads/2021/12/mike-pielulcci-headshot.png',
     book: { title: 'American Kings: A Biography of the Quarterback', author: 'Seth Wickersham', genre: 'History & Biography', year: 2024, summary: 'ESPN\'s Seth Wickersham explores the cultural mythology of the quarterback position, examining the immense pressure, sacrifice, and dark personal costs of striving for this idolized status.', coverImageUrl: 'https://assets.dmagstatic.com/wp-content/uploads/2026/06/American-Kings-A-Biography-of-the-Quarterback-scaled.webp', bookshopUrl: 'https://go.skimresources.com?id=254083X1738117&xs=1&url=https%3A%2F%2Fbookshop.org%2Fp%2Fbooks%2Famerican-kings-a-biography-of-the-quarterback-seth-wickersham%2F480481f50b333ec6%3Fean%3D9781368099189%26next%3Dt&sref=summer-reading-guide', bnUrl: 'https://on.ltk.com/+iAnbgF7Xwmf2HQxIYW0_0Q', amazonUrl: 'https://on.ltk.com/+usr1Gwaugef9qBvlldxPTw', interabangUrl: 'https://interabangbooks.com/book/9781368099189' },
     shortQuote: 'A sociological examination of why one position has taken on such an outsized role in American society. The prose and reporting will keep you hooked whether or not you\'re a football fan.',
     fullQuote: 'A sociological examination of why one position has taken on such an outsized role in American society. The prose and reporting will keep you hooked whether or not you\'re a football fan.',
@@ -232,7 +232,7 @@ const RAW: Raw[] = [
     fullQuote: 'One of the most gripping nonfiction books ever written — a true story of survival, resilience, and impossible choices.',
   },
   {
-    name: 'Tracy Skeans', role: 'Yum! Brands', headshotUrl: '',
+    name: 'Tracy Skeans', role: 'Chief People Officer and COO, Yum! Brands', headshotUrl: '',
     book: { title: 'The Boys in the Boat', author: 'Daniel James Brown', genre: 'History & Biography', year: 2013, summary: 'Nine working-class University of Washington rowers, struggling through the Great Depression, bond into a world-class team competing for gold at the 1936 Berlin Olympics.', coverImageUrl: 'https://assets.dmagstatic.com/wp-content/uploads/2026/06/The-Boys-in-the-Boat.webp', bookshopUrl: 'https://go.skimresources.com?id=254083X1738117&xs=1&url=https%3A%2F%2Fbookshop.org%2Fp%2Fbooks%2Fthe-boys-in-the-boat-movie-tie-in-nine-americans-and-their-epic-quest-for-gold-at-the-1936-berlin-olympics-daniel-james-brown%2Faa2c47420b6fd1a6%3Fean%3D9780143125471%26next%3Dt&sref=summer-reading-guide', bnUrl: 'https://on.ltk.com/+qF5y9dIZes2yYoGhX4ROqg', amazonUrl: 'https://on.ltk.com/+CWLCDj1g7jkcP6LUKXzLog', interabangUrl: 'https://interabangbooks.com/book/9780143125471' },
     shortQuote: 'Displays the significance of teamwork, emphasizing that each role is essential and that, collectively, individuals can achieve any objective.',
     fullQuote: 'Displays the significance of teamwork, emphasizing that each role is essential and that, collectively, individuals can achieve any objective.',
@@ -262,13 +262,13 @@ const RAW: Raw[] = [
     fullQuote: 'We can learn from history.',
   },
   {
-    name: 'Brandy Richardson', role: 'Saks Global', headshotUrl: '',
+    name: 'Brandy Richardson', role: 'CFO, Saks Global', headshotUrl: '',
     book: { title: 'The One Thing', author: 'Gary Keller & Jay Papasan', genre: 'Self-Help, Creativity & Spirituality', year: 2012, summary: 'Extraordinary results come from extreme focus. By identifying and dedicating time to the single most important task, you create a domino effect that makes everything else easier or unnecessary.', coverImageUrl: 'https://assets.dmagstatic.com/wp-content/uploads/2026/06/The-One-thing.webp', bookshopUrl: 'https://go.skimresources.com?id=254083X1738117&xs=1&url=https%3A%2F%2Fbookshop.org%2Fp%2Fbooks%2Fthe-one-thing-the-surprisingly-simple-truth-about-extraordinary-results-gary-keller%2F266003%3Fean%3D9781885167774%26next%3Dt&sref=summer-reading-guide', bnUrl: 'https://on.ltk.com/+MyDuTN0Jh-irzW3FkO_TKA', amazonUrl: 'https://on.ltk.com/+eBd4lBL-J_thSZBv0YKZeg', interabangUrl: 'https://interabangbooks.com/book/9781885167774' },
     shortQuote: 'Teaches you to focus your energy on the one thing that will best set you up for success. It breaks down big goals into steps, instead of trying to boil the ocean.',
     fullQuote: 'Teaches you to focus your energy on the one thing that will best set you up for success. It breaks down big goals into steps, instead of trying to boil the ocean.',
   },
   {
-    name: 'Torey Littlejohn', role: 'JLL', headshotUrl: '',
+    name: 'Torey Littlejohn', role: 'Senior Managing Director, JLL', headshotUrl: '',
     book: { title: 'The Let Them Theory', author: 'Mel Robbins', genre: 'Self-Help, Creativity & Spirituality', year: 2026, summary: 'A mindset shift that advises you to stop wasting energy trying to control how other people think, act, or feel — and simply "let them" be themselves.', coverImageUrl: 'https://assets.dmagstatic.com/wp-content/uploads/2026/06/The-Let-them-Theory.webp', bookshopUrl: 'https://go.skimresources.com?id=254083X1738117&xs=1&url=https%3A%2F%2Fbookshop.org%2Fp%2Fbooks%2Fthe-let-them-theory-a-life-changing-tool-that-millions-of-people-can-t-stop-talking-about-mel-robbins%2F8931482daebcd6e1%3Fean%3D9781401971366%26next%3Dt&sref=summer-reading-guide', bnUrl: 'https://on.ltk.com/+KkVx75jp7FNammzwsH6Cdg', amazonUrl: 'https://on.ltk.com/+zbbrdhB1DvpD_5HS6tPbgQ', interabangUrl: 'https://interabangbooks.com/book/9781401971366' },
     shortQuote: 'Encouraged me to focus on what I can control: my thoughts, opinions, actions, and reactions. Energy spent trying to control others is wasted and stressful.',
     fullQuote: 'Encouraged me to focus on what I can control: my thoughts, opinions, actions, and reactions. Energy spent trying to control others is wasted and stressful.',
@@ -286,7 +286,7 @@ const RAW: Raw[] = [
     fullQuote: 'A remarkable account of what truly matters, written by a CEO with 100 days left to live. Shifts your perspective on work, time, and what a life well-lived looks like.',
   },
   {
-    name: 'Jennifer Chandler', role: 'Bank of America', headshotUrl: '',
+    name: 'Jennifer Chandler', role: 'Managing Director, Bank of America', headshotUrl: '',
     book: { title: 'Good to Great', author: 'Jim Collins', genre: 'Business, Careers & Success', year: 2001, summary: 'Jim Collins identifies the key factors that allow ordinary companies to transition into industry powerhouses that outperform the stock market by at least 3× over 15 years.', coverImageUrl: 'https://assets.dmagstatic.com/wp-content/uploads/2026/06/Good-to-Great.webp', bookshopUrl: 'https://go.skimresources.com?id=254083X1738117&xs=1&url=https%3A%2F%2Fbookshop.org%2Fp%2Fbooks%2Fgood-to-great-why-some-companies-make-the-leap-and-other-s-don-t-jim-collins%2Fec0b317c56aaceb4%3Fean%3D9780066620992%26next%3Dt&sref=summer-reading-guide', bnUrl: 'https://on.ltk.com/+cJl8iEbKs1iGZn2LNtM7WA', amazonUrl: 'https://on.ltk.com/+oiV0SVxFPnvsE7LE_2SRkg', interabangUrl: 'https://interabangbooks.com/book/9780066620992' },
     shortQuote: 'Who before what, get the right people on the bus first, and greatness isn\'t a function of circumstance but of conscious choice and discipline.',
     fullQuote: 'Who before what, get the right people on the bus first, and greatness isn\'t a function of circumstance but of conscious choice and discipline.',
@@ -412,7 +412,7 @@ const RAW: Raw[] = [
     fullQuote: 'A great entry point for anyone reluctant to dive into fantasy. The characters are human, many don\'t believe in magic, and the world-building is straightforward.',
   },
   {
-    name: 'Donna Letier', role: 'Gardenuity', headshotUrl: '',
+    name: 'Donna Letier', role: 'Founder, Gardenuity', headshotUrl: '',
     book: { title: 'The Little Engine That Could', author: 'Watty Piper', genre: "Children's Book", year: 1930, summary: 'An American folktale that teaches children the value of optimism and hard work. A small engine agrees to pull a heavy load over a mountain, repeating "I think I can" until she succeeds.', coverImageUrl: 'https://assets.dmagstatic.com/wp-content/uploads/2026/06/The-little-engine-that-could.webp', bookshopUrl: 'https://go.skimresources.com?id=254083X1738117&xs=1&url=https%3A%2F%2Fbookshop.org%2Fp%2Fbooks%2Fthe-little-engine-that-could-watty-piper%2F974c14805d7a19d6%3Fean%3D9780593426432%26next%3Dt&sref=summer-reading-guide', bnUrl: 'https://on.ltk.com/+yKveEL4I8D277euugrEqsQ', amazonUrl: 'https://on.ltk.com/+gqrdKvXpauqeR3QntoPynA', interabangUrl: 'https://interabangbooks.com/book/9780448405209' },
     shortQuote: '"I think I can" isn\'t just a phrase; it\'s a mindset. And the little engine didn\'t make it up the hill alone — together, belief and perseverance make the impossible possible.',
     fullQuote: '"I think I can" isn\'t just a phrase; it\'s a mindset. And the little engine didn\'t make it up the hill alone — together, belief and perseverance make the impossible possible.',
