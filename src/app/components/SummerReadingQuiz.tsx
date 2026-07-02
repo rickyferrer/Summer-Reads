@@ -281,7 +281,7 @@ function EmailOptIn({ onContinue, onEmailSubmit, category }: {
         Want more recommendations like this?
       </h2>
       <p style={{ fontSize: 15, color: '#555', margin: '0 0 2rem', lineHeight: 1.6 }}>
-        Sign up for <em>D Brief</em>, our newsletter, and we'll send you the best of Dallas every morning.
+        Sign up for <em>D Brief</em>, our newsletter, and we'll send you the best of Dallas every Monday.
       </p>
       <form onSubmit={handleSubmit} style={{ maxWidth: 400, margin: '0 auto' }}>
         <input type="email" value={email} onChange={e => { setEmail(e.target.value); setStatus('idle'); }}
